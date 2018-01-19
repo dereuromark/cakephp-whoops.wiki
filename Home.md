@@ -41,3 +41,7 @@ Note: you can also use `/usr/bin/env pstorm` instead of the sh file (or even `/u
 
 ## Setup for MacOS
 (who wants to do that?)
+
+
+## Further links
+See also https://github.com/filp/whoops/blob/master/docs/Open%20Files%20In%20An%20Editor.md
