@@ -44,4 +44,5 @@ Note: you can also use `/usr/bin/env pstorm` instead of the sh file (or even `/u
 
 
 ## Further links
-See also https://github.com/filp/whoops/blob/master/docs/Open%20Files%20In%20An%20Editor.md
+- https://pla.nette.org/en/how-open-files-in-ide-from-debugger
+- https://github.com/filp/whoops/blob/master/docs/Open%20Files%20In%20An%20Editor.md
