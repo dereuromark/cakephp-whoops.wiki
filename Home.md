@@ -1,9 +1,16 @@
-# Setup for Linux
+## CakePHP version map
 
-## Arch Linux
+| CakephpWhoops plugin | branch | CakePHP core | PHP min |
+| --- | --- | --- | --- |
+|0.x | cake3 | 3.x | PHP 5.6 |
+|1.x | master | 4.x | PHP 7.2 |
+
+## Setup for Linux
+
+### Arch Linux
 Install the package `aur/phpstorm-url-handler`. See below for Firefox.
 
-## General instructions
+### General instructions
 
 __This was tested on Linux Mint but should apply for any modern desktop. Please feel free to add instructions for your distribution, e.g. Ubuntu.__
 
